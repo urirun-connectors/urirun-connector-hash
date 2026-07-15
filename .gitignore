@@ -1,3 +1,4 @@
 /urirun-connector-hash
 urirun-connector-hash
 *.exe
+.code2llm_cache
