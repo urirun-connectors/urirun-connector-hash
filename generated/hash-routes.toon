@@ -1,0 +1,3 @@
+# wellmanifest.registry/toon@1 projection=HASH_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[1]{id,uri,source_kind,effects}:
+  hash://host/text/query/sha256,hash://host/text/query/sha256,connector,read
